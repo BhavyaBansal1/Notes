@@ -1,0 +1,53 @@
+day-2
+Agenda-: 
+1)Trigger
+2)Instead trigger(before )
+3)After trigger
+4)View
+5)CTE
+6)Assignment
+update tabal set colum increase by 10%
+delete employee if salary is less than 90000
+
+1)View :- it is underlying over the table 
+2)view is a virtual table carrying the reference of actual table 
+3)it acts as a pointer for actual table , view does not hold data rather than it holds the reference of the table
+4)It does not take parameter like function or variable
+5)Wither the view we cant perform dml operations like function 
+6)view can fetch a data from multiple table support join
+7)once view is created then we can apply dml operation means insid3e the view we cannot perform dml operations
+8)view is a snapshot of a table and table can have multiple view
+9)view does not return the value
+
+
+1)Trigger is a special kind of procedure primarily meant for performing the action based insert ,update, delete
+2)the main subjective of trigger is to maintain the data intirgrity or  refrential intrigrity
+3)magic table is a kind of temporary table plays a major role .
+4)magic table hold the structure of actual table and available till program is running
+
+work flow
+	process dig of after trigger
+	--user >magic table> query > trigger > actual table>update 
+
+	process dig of after trigger
+	--user >magic table>query>trigger>queery>actual table update
+
+When to use instead of trigger  
+validation ,business rules of organization maintain the intrigrity of data 
+--for insert ....inserted a table(magic table)
+--for update ....inserted a table(magic table)
+--for delete ....inserted a table(magic table)
+
+when to use after trigger 
+
+Audating , to maintain the log etc.
+
+
+Assignment--)
+create 3 to 4 program based on view 
+-------------------------------------------------------------------------------------
+recursive cte is basically loop on select query 
+cte is basicall space for query for single use
+
+
+
