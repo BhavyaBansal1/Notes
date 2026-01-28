@@ -1,0 +1,24 @@
+Architecture of connected mode
+1)using sequel connection you can connect to database it contain parameterize as query
+Sequel connection has 2 function open ,close. return void.
+Sequel command class is use to perform query in sequel connection. it has 2 params------query,
+Sequel command has 3 major functions
+Execution nonquery -- return int use for DML operation.
+Execute Reader --is meant for fetching data . it passes data to sequel reader and then to coustomer -- it uses Read function which give 1 record null. if reader is not there
+					      it will return true or false -- it will retun to data reader.
+Execute scaler -- return object when used
+
+Sequel reader:  --it is a helper method(help to perform operation)
+
+
+
+
+Disconnected data architecture:--
+1)Sql Connected
+2)Sql Command
+3)Sql data Adapter--it has fill function 
+fills-- after copying data from db and passing to dataset it become disconnected
+
+connect to data set
+
+if there is any update in dataset then we transfer that data to database.

@@ -1,0 +1,28 @@
+Entity Framework:-
+ORM:- How object can talk with table data without using third party(means without  using ADO.net)
+By using Entity framework ,we can directly connected to any type of database
+
+Code first Approach:-You design a  program in such a way at runtime database can be created.
+Mechanism used:--
+Migration -It is technique how class can convert in tables and properties can be converted into columns.  class--->table    properties---->colums
+
+Db first approach:= I this data base is there in which there are tables and columns in this approach at runtime tables are converted in rows and column will be converted in 
+                            properties .
+				table -->class  columns-->properties With the help of certain mechanism
+
+Model First Approch--->>
+Edmx:= It is a visual designer which work like code first in which we write table name and columns name inside edmx  to generate database with the help of approach
+
+
+
+Entity Framework core:--
+1)Code first approach.
+2)Db first approach.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Code first approach:-- 2 classes are MAin
+1)DbContext
+2)Dbset --It is genric class
+
+------------------------------------------------------------
+
+ 

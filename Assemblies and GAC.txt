@@ -1,0 +1,116 @@
+Assemblies and GAC
+When we compile a source code ,when we compile the source code using build, just after compilation it generate a file
+If we used main method then the extension is ".exe.
+If main method is not there  then extension is:".dLl".
+// to this we need to tell compiler for this otherwise compile time error will come(Main not found)
+If we want to generate 
+
+After compilation ,the file is generated (whether it is .exe or dil),this file is known as Assemble. 
+
+
+
+
+Dll is a private assembly. then exe file can come in it then it can access of it
+
+some command for visual studio till  2015
+csc-> C sharp compiler    Rowsley in 2022
+
+sm(Strong name)-- for sheared assembly
+gactil---assembly catch utility (Global)
+
+
+Saered Assembly -- to make it we should have a2 architecture.
+--
+1) first run sm command -- creates the 
+ key it (tool is used id RSAA(Symmetric algorithm)// n ot available in dotnet core )-------sm  -k  file name.snk
+2)Associate the key with source code
+3Build (compile)-- the dll got the public key
+4)Gacutil is a command -i space name of dll -- as soon we release this command assembly get store in gac folder publically in global. and private key will be generated.
+
+5) now if we try to take reference of public assembly or shared assembly. then public key will be sheaed then we are otherwise to access shaered assembly.
+
+After making sheared assembly we have to check the property of dll and mark local copy false then it will not make duplicate copy
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Linq-- Language Integrated Query:
+
+Entity Framework provides the library by which we can connect to database.
+It does not understand sql query.
+It comes in System.linq namespace
+Linq have standard set of query which help us to contact us to any type of code or in any language.
+C# is tightly integrated with Linq(it helps to communicate with any type of source for data.)
+Linq says that there are 2 ways to connect with data.
+
+Query Expression  says it can give feel of sequel as it is open source
+Lambda Expression:--It give extension method plus anonymus method it can only by delegate(more imp)
+
+Linq Operators:--
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Delegate::- I help in
+Anonymous
+Lambda Operator 
+Event Architecture
+Multi Caste
+Single cast
+If delegate can have more than one reference then it is called multicast delegate
+If delegate  have only one reference then it is called single cast delegate
+
+It gives you privilege to create object to reference 
+It is function pointer and best way to achieving the encapsulation
+
+In copy..
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Reflection:-->By reflection we can create the object of the class without new ,and also show details of the class.
+1) It is a namespace
+2)Major classes
+constructor info
+Method info
+Member info
+property info.
+Assembly is a compiled file of source code
+Assembly consist of many thing like 
+Menifist -- On which we are compiling our code... ~Platform
+Metadata-- Describe the information about our source code
+IL-Intermediate language which is neither HLL nor LLL.
+Resources--cultural language english
+C#,java can make webwork
+
+
+Clr -- It is a runtime environment. i know low level language which help c# to run on cross platform.
+
+When clr checks complete assembly then it call just in time compiler
+Jit only talk to IL(in assembly) then convert it to HLL machine code acc. to os and this process is know as on fly conversion.
+
+
+
+After checking Metadata clr call reflection for memory management..
+
+ILDASM--
+This tool is made my Microsoft by using reflrction
+It is used to get information about  classes/variable/function/namespace from exe file or dll file..
+
+Attribute:--It give us additional information much more about  the class.
+To get information about the metadata
+Ways for creating attributes 
+Custom attributes.
+Pre defined Attributes.
+
+
+Include invoking Members using Reflection binding Options :--By reflection we can create the object of the class without new ,and also show details of the class.
+meaning we can invoke members using reflaction
+Binding==When we want to call the private variables methods then we need to use some additional Keywords
+
+By reflection we can create object of class without using new keyword then it is late binding
+
+
+
+
+
+
+
+
+We have inbuilt attribute and predefined attributes are respective
+1)serializable
+2)Obsilate
+

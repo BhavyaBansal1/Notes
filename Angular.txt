@@ -1,0 +1,98 @@
+Angular is a framework and follow component based architecture
+framework - every thing is pre defined in it
+library vs framework---
+framework ease the development as every thing is pre defined just plug and play..
+Framework consist of 
+1)Library
+2)Complier
+3)Runtime Environment
+4)Tsc compiler--for typescript
+
+I consist of all these things just to create "components" 
+
+Angular use local server known as dev server
+
+difference between controller in mvc and controller in Webapi is -- in mvc we have class controller and in webapi we have controller base..
+
+Why we use Component-->To create virtual dom. 
+Dom-->Is present in browser 
+which leads Html.
+Dom follows object model architecture.
+Object Model--Nested principle ---Inner Principle
+Every Object is tag and every tag is an object
+How to make own tag is component
+Virtual dom run on real dom but it use create own tags
+
+only 2 language can create its own tag react and angular
+
+We create own tag to increase browser capability 
+
+Main use of angular is to create virtual dom. and its use to create personal tag.
+
+Angular does not support virtual dom .. That is why react is faster
+
+Shadow dom.- As when we refresh the page both dom will me refreshed and (self dom.)is fixed in real dom
+
+Angular support virtual dom by statrgy principle 
+push mechanism - Technique by which angular can support virtual dom
+
+Angular has  frameworks
+1)jasmine framework-- for unit testing
+2)Angular framework
+
+2)Karma-- is load runner
+
+Moq=is a library which enable us to mock --which help us to create a clone and test on it
+
+
+Architecture of angular:--->>
+	
+Angular.json--> 
+
+Work Flow->
+
+1)Local server is initialize =Dev Sever
+2)Main.ts called
+3)We cange port number 
+$)MAin has certain function
+
+function has 2 thing 
+app.config
+app.route
+
+
+In app.confing we write dependies and services
+
+
+What is spa?
+When one component give output of multiple component is a spa
+
+
+all component rather tha n app act as partial view
+
+
+Index knows only one component which we write in bootstrap 
+Every component is a tag
+
+
+Index.htm
+
+<html>
+<body>
+<app> ---- it contating many components 
+
+</app>
+</body>
+</html>
+
+I anything start with @sign is a directive 
+component is a directive to create a own tag using selctor
+I allow to create a tag and tag name by the selector 
+Best part of component directive is by the selector .
+What is component directive 
+
+
+
+Async validator:-It id client side validation -- In angular cant connect to database so it connect to coewebapi it uses for checking the details of the user. We cant check things which cant be dine on client side we need to go sever side
+we use the key word validatorfn() .
+

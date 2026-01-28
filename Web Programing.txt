@@ -1,0 +1,63 @@
+                                                  Web Programing
+Asp.net -it is a technology or framework to create web forms.
+Web application--when multiple website  are connected in single web site is known as web application. 
+Web site-sing site which give information about single thing.(eg-- Mphasis).It is without sln file.   
+
+Web-form-- We ca make by asp.net .Asp .net is meant for creating web application 
+Asp.Net Mvc no event. That is why we internally use delegate to create event
+every form has 2 parts 
+1)Aspx
+2)Code behind or code  
+Generally we drag and drop control tools bog to asp.net. But we code of it in code behind
+
+If any control is pre seeded with (asp:) it is send to be server control
+
+Server control later on convert into html control.. according to browser (because al, browser does not understand all html syntax)
+
+
+Server control               Html control
+<asp:TextBox Id=t1>----->    <input type=text; id=t1>
+   
+
+aspx + aspx.cs==Every page has two things ==Browser                            
+
+aspx--> converted to html control(later request depending on browser) for compatibility
+It can have both type of control(server control, html control)
+html control does not support event.
+only fixed thing convert into html all event are server control (as by de4legate handle event). It also support validation.
+
+
+aspx.cs--> It converted into dll as it does not have main Known as Assembley only after Request;   on (server side);
+
+aspnet_compiler.exe --- It convert server control to html control;    (on server side);
+
+view state--> It can remember the data even after posting (until browser is closed).
+It has aspx page and take sever control which control in html control and while conversation it make a hidden variable which store value in hidden field.
+that persist until browser is closed ..
+
+Session:-->It allow to move from one page to next page
+1)It is inbuilt object by which we pas data from one page to another..
+2)It is individual for every user after login
+3)Session .abandon for logout or kill our session instantly.
+
+Application:->It is like a global variable in asp.net it behave as static variable.
+It act as object`
+It is used when multiple page has common data .
+Application[variable name= "connection string]
+global.asax.cs.
+
+What is aspx -> it give url/endpoint to the user 
+Http :localhost :Any port number  ex:
+http:localhost:5000/sh.apx it run at iis --Internet information service.
+Browser 
+client            server
+
+Asp.net                   MVC                    Core webApi
+hosting at iis           hosting at iis        hosting at kestrel server(Evalution of .netcore)
+
+To display we use response .write
+
+
+
+
+Response.Redirect-->Shifting from one page to another..
